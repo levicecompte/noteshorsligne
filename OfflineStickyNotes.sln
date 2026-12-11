@@ -1,0 +1,18 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OfflineStickyNotes", "OfflineStickyNotes.csproj", "{7A2B0AF4-11E4-4B10-95CA-7F709E198D30}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7A2B0AF4-11E4-4B10-95CA-7F709E198D30}.Debug|Any CPU.ActiveCfg = Debug|AnyCPU
+		{7A2B0AF4-11E4-4B10-95CA-7F709E198D30}.Debug|Any CPU.Build.0 = Debug|AnyCPU
+		{7A2B0AF4-11E4-4B10-95CA-7F709E198D30}.Release|Any CPU.ActiveCfg = Release|AnyCPU
+		{7A2B0AF4-11E4-4B10-95CA-7F709E198D30}.Release|Any CPU.Build.0 = Release|AnyCPU
+	EndGlobalSection
+EndGlobal
